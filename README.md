@@ -36,11 +36,13 @@
 
 ---
 
-## 📂 Project Roadmap
+## 📂 Projects & Roadmap
+
+**Featured project:** [Password Strength Checker](https://github.com/ManarCyber/password-strength-checker) — a Python CLI tool for local password assessment, pattern detection, and actionable feedback. Includes automated tests and English documentation.
 
 | Project | Status |
 |---|---|
-| Password Strength Checker | Planned |
+| [Password Strength Checker](https://github.com/ManarCyber/password-strength-checker) | Completed — 17 tests passed |
 | File Encryption Tool | Planned |
 | Phishing URL Detector | Planned |
 | File Integrity Monitor | Planned |
