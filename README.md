@@ -36,20 +36,22 @@
 
 ---
 
-## 📂 Projects & Roadmap
+## 📂 Cybersecurity Projects
 
 **Featured project:** [Password Strength Checker](https://github.com/ManarCyber/password-strength-checker) — a Python CLI tool for local password assessment, pattern detection, and actionable feedback. Includes automated tests and English documentation.
 
 | Project | Status |
 |---|---|
 | [Password Strength Checker](https://github.com/ManarCyber/password-strength-checker) | Completed — 17 tests passed |
-| File Encryption Tool | Planned |
-| Phishing URL Detector | Planned |
-| File Integrity Monitor | Planned |
-| Security Log Analyzer | Planned |
-| SOC Home Lab | Planned |
+| [File Encryption Tool](projects/file-encryption-tool/README.md) | Completed — 10 tests passed |
+| [Phishing URL Detector](projects/phishing-url-detector/README.md) | Completed — 9 tests passed |
+| [File Integrity Monitor](projects/file-integrity-monitor/README.md) | Completed — 7 tests passed |
+| [Security Log Analyzer](projects/security-log-analyzer/README.md) | Completed — 7 tests passed |
+| [SOC Home Lab](projects/soc-home-lab/README.md) | Simulation completed — 8 tests passed |
 
 ---
+
+**Portfolio notes:** Six guided, AI-assisted learning projects; 58 automated tests passed across all projects during local development. The SOC project is an offline simulation, not a live SIEM deployment. The five newer projects are organized in the [projects directory](projects). No paid cloud services or APIs were used.
 
 ## 🎯 Career Goals
 

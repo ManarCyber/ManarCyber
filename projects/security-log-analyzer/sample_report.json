@@ -1,0 +1,18 @@
+{
+  "events": 7,
+  "invalid_lines": [],
+  "alerts": [
+    {
+      "type": "repeated_failed_logins",
+      "source_ip": "192.0.2.10",
+      "count": 5,
+      "timestamp": "2026-01-01T12:04:00+00:00"
+    },
+    {
+      "type": "success_after_failures",
+      "source_ip": "192.0.2.10",
+      "user": "lab-user",
+      "timestamp": "2026-01-01T12:05:00+00:00"
+    }
+  ]
+}
